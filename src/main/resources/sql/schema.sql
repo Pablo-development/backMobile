@@ -1,0 +1,2 @@
+CREATE DATABASE IF NOT EXISTS biblio;
+USE biblio;
